@@ -1,5 +1,3 @@
-package log;
-
 public class LogEntry
 {
     private LogLevel m_logLevel;

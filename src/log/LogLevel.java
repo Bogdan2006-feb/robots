@@ -1,5 +1,3 @@
-package log;
-
 public enum LogLevel
 {
     Trace(0),
